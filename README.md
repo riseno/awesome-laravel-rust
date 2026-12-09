@@ -41,6 +41,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 ### Provider drivers
 
 - [bento-laravel](https://crates.io/crates/bento-laravel) - Bento SDK: send transactional email through Bento, track events, and manage subscribers. [Repository](https://github.com/bentonow/bento-laravel-rust-sdk). By bentonow.
+- [laravel-mailbox](https://crates.io/crates/laravel-mailbox) - Receives inbound email from Mailgun, Postmark, Amazon SES, SendGrid and Resend webhooks, and routes it to handlers. [Repository](https://github.com/riseno/laravel-mailbox). By riseno.
 - [lettermint-laravel](https://crates.io/crates/lettermint-laravel) - Lettermint driver: send email, use the Lettermint API and receive verified webhooks. [Repository](https://github.com/lettermint/lettermint-laravel-rust). By lettermint.
 - [postshiba-laravel](https://crates.io/crates/postshiba-laravel) - PostShiba mail driver: send email through PostShiba, call the API, and receive verified delivery webhooks. [Repository](https://github.com/postshiba/postshiba-laravel-rust). By postshiba.
 - [spatie-laravel-mailcoach-mailer](https://crates.io/crates/spatie-laravel-mailcoach-mailer) - Send transactional email using Mailcoach. [Repository](https://github.com/spatie/laravel-mailcoach-mailer-rust). By spatie.
