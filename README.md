@@ -36,6 +36,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 
 ### Any mail server
 
+- [laravel-mail-css-inliner](https://crates.io/crates/laravel-mail-css-inliner) - Inlines the CSS of every HTML email the application sends. [Repository](https://github.com/riseno/laravel-mail-css-inliner). By riseno.
 - [smtp-for-laravel](https://crates.io/crates/smtp-for-laravel) - SMTP mail transport: send through any SMTP server. [Repository](https://github.com/teneo-be/smtp-for-laravel). By teneo-be.
 
 ### Provider drivers
