@@ -36,7 +36,6 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 
 ### Any mail server
 
-- [laravel-mail-css-inliner](https://crates.io/crates/laravel-mail-css-inliner) - Inlines the CSS of every HTML email the application sends. [Repository](https://github.com/riseno/laravel-mail-css-inliner). By riseno.
 - [smtp-for-laravel](https://crates.io/crates/smtp-for-laravel) - SMTP mail transport: send through any SMTP server. [Repository](https://github.com/teneo-be/smtp-for-laravel). By teneo-be.
 
 ### Provider drivers
@@ -142,6 +141,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [fusion-stack-laravel-rust](https://crates.io/crates/fusion-stack-laravel-rust) - Fusion Stack: versioned, documented JSON APIs with standard errors. [Repository](https://github.com/fusion-stack/framework). By fusion-stack.
 - [laravel-brain](https://crates.io/crates/laravel-brain) - Laravel Brain's interactive architecture viewer with a Rust source-code analyzer. [Repository](https://github.com/jyoungblood/laravel-brain-rust). By jyoungblood.
 - [laravel-docs](https://crates.io/crates/laravel-docs) - A documentation site and API reference: Markdown guides, an OpenAPI document built from your routes, and plain-text pages for AI agents. [Repository](https://github.com/RanaMoizHaider/laravel-docs). By RanaMoizHaider.
+- [laravel-mail-css-inliner](https://crates.io/crates/laravel-mail-css-inliner) - Inlines the CSS of every HTML email the application sends. [Repository](https://github.com/riseno/laravel-mail-css-inliner). By riseno.
 - [laravel-mcp](https://crates.io/crates/laravel-mcp) - Model Context Protocol servers for Laravel Rust applications: a port of Laravel MCP. [Repository](https://github.com/rivervo/laravel-mcp). By rivervo.
 - [laravel-rust-debugbar](https://crates.io/crates/laravel-rust-debugbar) - A debug bar: requests, queries, logs, timeline, and Inertia visits. [Repository](https://github.com/eznix86/laravel-rust-debugbar). By eznix86.
 - [laravel-rust-lens](https://crates.io/crates/laravel-rust-lens) - Extensible developer inspector toolbar. [Repository](https://github.com/CodeWithDennis/laravel-rust-lens). By CodeWithDennis.
