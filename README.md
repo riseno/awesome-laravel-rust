@@ -165,6 +165,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 - [embed-kit](https://crates.io/crates/embed-kit) - Get the information of any web page (oEmbed, Open Graph, Twitter Cards, JSON-LD, HTML), on its own or in Laravel Rust. A port of php-embed/Embed 4.8.0. [Repository](https://github.com/php-embed/embed-rs). By php-embed.
 - [laracrust-rut](https://crates.io/crates/laracrust-rut) - Tools to parse, validate and generate Chilean RUT. [Repository](https://github.com/Laracrust/Rut). By Laracrust.
 - [laraindexnow](https://crates.io/crates/laraindexnow) - IndexNow: tell Bing, Yandex and other search engines a URL changed, the moment it changes. [Repository](https://github.com/edulazaro/laraindexnow-rust). By edulazaro.
+- [laravel-aws](https://crates.io/crates/laravel-aws) - AWS SDK for Rust clients, configured from the application's environment. [Repository](https://github.com/riseno/laravel-aws). By riseno.
 - [laravel-bangladesh-geocode](https://crates.io/crates/laravel-bangladesh-geocode) - Bangladesh administrative divisions and post offices. By devfaysal.
 - [laravel-codicefiscale](https://crates.io/crates/laravel-codicefiscale) - Adapter for the codicefiscale crate. [Repository](https://github.com/robertogallea/laravel-codicefiscale-rs). By robertogallea.
 - [laravel-localization](https://crates.io/crates/laravel-localization) - Translations, ICU plural rules, locale detection, localized validation messages and translated routes. [Repository](https://github.com/RanaMoizHaider/laravel-localization). By RanaMoizHaider.
