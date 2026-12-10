@@ -53,6 +53,7 @@ Not affiliated with or endorsed by Laravel. Laravel is a trademark of Laravel Ho
 
 - [activitysmith-laravel](https://crates.io/crates/activitysmith-laravel) - ActivitySmith: send Push Notifications and Live Activities to your iPhone from Laravel notifications, jobs, and handlers. [Repository](https://github.com/ActivitySmithHQ/activitysmith-rust). By ActivitySmithHQ.
 - [inertiaui-notifications](https://crates.io/crates/inertiaui-notifications) - Toasts, a notification center, preferences and Web Push for Inertia apps. [Repository](https://github.com/inertiaui/notifications). By inertiaui.
+- [laravel-slack](https://crates.io/crates/laravel-slack) - Interactive Slack apps: slash commands, events, modals, shortcuts, App Home, OAuth and Socket Mode. [Repository](https://github.com/riseno/laravel-slack). By riseno.
 - [spatie-laravel-webhook-client](https://crates.io/crates/spatie-laravel-webhook-client) - Receive webhooks. [Repository](https://github.com/spatie/laravel-webhook-client-rust). By spatie.
 - [spatie-laravel-webhook-server](https://crates.io/crates/spatie-laravel-webhook-server) - Send signed webhooks. [Repository](https://github.com/spatie/laravel-webhook-server-rust). By spatie.
 - [turbo-laravel-rust](https://crates.io/crates/turbo-laravel-rust) - Hotwire Turbo: Turbo Streams, Frames, Drive helpers, and Reverb broadcasting. [Repository](https://github.com/gianargamosa/turbo-laravel-rust). By gianargamosa.
